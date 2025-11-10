@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pedidos",
+  "info": {
+    "singularName": "pedido",
+    "pluralName": "pedidos",
+    "displayName": "pedido"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Nombre_Cliente": {
+      "type": "string"
+    },
+    "Telefono_Cliente": {
+      "type": "string"
+    },
+    "Direccion_envio": {
+      "type": "text"
+    },
+    "Items_Comprados": {
+      "type": "json"
+    },
+    "Total_Pedido": {
+      "type": "decimal"
+    },
+    "Estado": {
+      "type": "enumeration",
+      "enum": [
+        "Pendiente",
+        "Pagado",
+        "Enviado",
+        "Entregado"
+      ]
+    }
+  }
+}
